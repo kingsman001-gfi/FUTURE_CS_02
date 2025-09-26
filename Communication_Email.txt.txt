@@ -1,0 +1,10 @@
+﻿SIMULATED COMMUNICATION EMAIL TO STAKEHOLDERS
+
+
+To: SOC Manager Subject: Security Incident Summary – Task 2
+Dear Team,
+During routine log analysis via Splunk SIEM, we identified multiple high-risk alerts including malware infections, failed login attempts, and suspicious external IP activity.
+User Bob appears to be compromised, with links to ransomware and unauthorized access events.
+Recommended actions include isolating affected systems, blocking IP 203.0.113.77 and resetting credentials for impacted users.
+Please review the attached report and initiate remediation steps.
+Regards, Ibe Kingsley SOC Analyst – Future Interns Cybersecurity Program.
